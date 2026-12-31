@@ -1,8 +1,8 @@
 #Direectories
 .vs/
-#bing/
-#bing-int/
+bin/
+bin-int/
 
 
 #Files
-#*.user
+*.user
